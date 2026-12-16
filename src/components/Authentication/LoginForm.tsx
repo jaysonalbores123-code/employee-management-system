@@ -10,7 +10,7 @@ import { supabaseRest } from '@/utils/supabaseRest'
 type LoginValues = { email: string; password: string }
 
 const LOGIN_FIELDS: { name: keyof LoginValues; label: string; type: string; placeholder: string; autoComplete: string }[] = [
-  { name: 'email', label: 'Email', type: 'email', placeholder: 'name@company.com', autoComplete: 'email' },
+  { name: 'email', label: 'Email', type: 'email', placeholder: 'user email', autoComplete: 'email' },
   { name: 'password', label: 'Password', type: 'password', placeholder: 'Enter your password', autoComplete: 'current-password' },
 ]
 
