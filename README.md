@@ -1,6 +1,12 @@
 ﻿# Employee Management System (Template)
 A starter template built with **React**, **TypeScript**, **Vite**, **Chakra UI v3**, **React Router DOM**, and **Supabase** (`@/*` path alias preconfigured).
 
+## Members
+- Jayson G. Albores
+- Jessa Semillano
+- Reosyl Aguilar
+- Sam Duriga
+
 ## Available Paths
 
 | Path | Page / Behavior | File |
@@ -128,11 +134,10 @@ notify pgrst, 'reload schema';
 
 ```sql
 insert into public."ems-employees" (f_name, m_name, l_name, ext_name, email, phone) values
-    ('Juan', 'Santos', 'Dela Cruz', 'Jr.', 'juan.delacruz@company.com', '09171234567'),
-    ('Maria', 'Luna', 'Reyes', '', 'maria.reyes@company.com', '09182345678'),
-    ('Carlos', '', 'Mendoza', '', 'carlos.mendoza@company.com', '09193456789'),
-    ('Angela', 'Villanueva', 'Bautista', 'III', 'angela.bautista@company.com', '09204567890'),
-    ('Mark Anthony', 'Ramos', 'Garcia', '', 'mark.garcia@company.com', '09215678901');
+    ('Jayson', 'Gare', 'Albores', 'Jr.', 'jaysonalbores123@gmail.com', '09171234567'),
+    ('Jessa', 'Luna', 'Semillano', '', 'jessasemillano@gmail.com', '09182345678'),
+    ('Sam', '', 'Duriga', '', 'samDuriga@gmail.com', '09193456789'),
+    ('Reosyl', 'Villanueva', 'Aguilar', 'III', 'reosyl.aguilar@gamil.com', '09204567890'),
 ```
 
 Add at least one admin user in `ems-users` so you can sign in and access the Users page:
